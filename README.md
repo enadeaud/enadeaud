@@ -18,6 +18,7 @@
 <!-- PROJETS:DEBUT -->
 | Projet | Ce que ça fait | Langage | ⭐ | Dernière maj |
 |---|---|:-:|:-:|:-:|
+| [**Tester-GNL**](https://github.com/enadeaud/Tester-GNL) | — | C | 0 | 2026-12-04 |
 | [**tester-Libft**](https://github.com/enadeaud/tester-Libft) | Testeur « sardine » : comparaison avec la libc, Valgrind, malloc mis en échec, fuzzing, norme | C | 15 | 2026-11-16 |
 | [**betise-piscine**](https://github.com/enadeaud/betise-piscine) | De petits malus, beaucoup d’absurdité, et parfois Shrek. | Python | 5 | 2026-11-06 |
 | [**Testeur-Printf**](https://github.com/enadeaud/Testeur-Printf) | Testeur « rubben » pour ft_printf : comparaison avec printf, bonus (flags, largeur), Valgrind, norme | C | 8 | 2026-11-06 |
