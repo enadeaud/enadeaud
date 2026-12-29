@@ -7,6 +7,8 @@
 
 </div>
 
+**In English:** I'm a student at 42. I build test suites for the school's projects, and Recoupe, an OSINT investigation tool that runs on your own machine. It comes out in February 2027.
+
 ## Bientôt : Recoupe
 
 **Sortie prévue en février 2027.** Un outil d'investigation OSINT qui tourne sur votre machine : vous partez d'un domaine, d'une URL ou d'une adresse IP, et Recoupe rassemble ce que les sources publiques en disent.
@@ -17,9 +19,11 @@
 - **Passif par défaut** : rien ne contacte la cible sans votre accord
 - **Des rapports** en HTML, JSON, CSV, STIX 2.1 et GraphML
 
-<img width="100%" src="images/recoupe-graphe.png" alt="Le graphe d'une investigation dans Recoupe : domaines, e-mails, personnes et entreprises reliés entre eux" />
+<img width="100%" src="images/recoupe.gif" alt="Une investigation dans Recoupe : choix de la cible example.com, accord avant le module actif, résultats en direct, puis graphe" />
 
 <sub>Données fictives. Python · TypeScript · React</sub>
+
+**Abonnez-vous à [mon profil](https://github.com/enadeaud) pour voir passer la sortie.**
 
 ## Projets
 

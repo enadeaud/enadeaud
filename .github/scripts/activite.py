@@ -46,7 +46,9 @@ def calendrier(semaines):
     for x, semaine in enumerate(semaines):
         premier = date.fromisoformat(semaine[0]["date"])
         if premier.month != dernier_mois and x < len(semaines) - 2:
-            mois.append(f'<text x="{marge_g + x * pas}" y="18">{MOIS[premier.month - 1]}</text>')
+            # un mois réduit à une ou deux colonnes n'a pas la place pour son nom
+            if date.fromisoformat(semaines[x + 2][0]["date"]).month == premier.month:
+                mois.append(f'<text x="{marge_g + x * pas}" y="18">{MOIS[premier.month - 1]}</text>')
             dernier_mois = premier.month
         for jour in semaine:
             y = (date.fromisoformat(jour["date"]).weekday() + 1) % 7  # dimanche en haut, comme GitHub
@@ -75,6 +77,10 @@ def _test():
     assert series(j(1, 1, 0, 1, 1, 1), d) == (3, 3)
     assert series(j(1, 1, 1, 1, 0, 1, 0), d) == (1, 4)  # aujourd'hui à 0 ne casse pas la série
     assert series(j(1, 0, 0), d) == (0, 1)
+    sem = [[{"date": str(date(2025, 12, 28) + timedelta(7 * i)), "contributionLevel": "NONE", "contributionCount": 0}]
+           for i in range(8)]
+    svg = calendrier(sem)
+    assert "déc." not in svg and "janv." in svg  # décembre n'a qu'une colonne : pas de chevauchement
 
 
 if __name__ == "__main__":
