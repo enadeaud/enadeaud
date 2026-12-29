@@ -1,19 +1,27 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00BABC,100:7F52FF&height=140&section=header&text=Enadeaud&fontSize=48&fontColor=ffffff&fontAlignY=38" />
+<img width="100%" src="images/banniere.svg" alt="Enadeaud, étudiant à 42. Recoupe, outil d'investigation OSINT, sort en février 2027." />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00BABC&center=true&vCenter=true&width=600&lines=Salut+%F0%9F%91%8B;%C3%89tudiant+%C3%A0+42;C+%C2%B7+Python+%C2%B7+Bash+%C2%B7+" alt="Salut, étudiant à 42" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/42-%C3%89tudiant-000000?style=for-the-badge&logo=42&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-<img src="https://img.shields.io/github/stars/enadeaud?style=for-the-badge&logo=github&label=%C3%89toiles&color=00BABC" />
-<img src="https://img.shields.io/github/followers/enadeaud?style=for-the-badge&logo=github&label=Abonn%C3%A9s&color=7F52FF" />
+<img src="https://img.shields.io/github/stars/enadeaud?style=flat-square&label=%C3%89toiles&labelColor=14181d&color=6a55d6" alt="Étoiles" />
+<img src="https://img.shields.io/github/followers/enadeaud?style=flat-square&label=Abonn%C3%A9s&labelColor=14181d&color=6a55d6" alt="Abonnés" />
 
 </div>
 
-## 🛠️ Projets
+## Bientôt : Recoupe
+
+**Sortie prévue en février 2027.** Un outil d'investigation OSINT qui tourne sur votre machine : vous partez d'un domaine, d'une URL ou d'une adresse IP, et Recoupe rassemble ce que les sources publiques en disent.
+
+- **Plus de 120 modules** (DNS, certificats, adresses IP, e-mails, pseudonymes, entreprises…), la plupart sans clé d'API
+- **Un graphe** des entités trouvées et de leurs relations
+- **Une preuve pour chaque résultat** : module, heure et réponse brute
+- **Passif par défaut** : rien ne contacte la cible sans votre accord
+- **Des rapports** en HTML, JSON, CSV, STIX 2.1 et GraphML
+
+<img width="100%" src="images/recoupe-graphe.png" alt="Le graphe d'une investigation dans Recoupe : domaines, e-mails, personnes et entreprises reliés entre eux" />
+
+<sub>Données fictives. Python · TypeScript · React</sub>
+
+## Projets
 
 <!-- PROJETS:DEBUT -->
 | Projet | Ce que ça fait | Langage | ⭐ | Dernière maj |
@@ -25,17 +33,15 @@
 | [**Testeur-Codexion**](https://github.com/enadeaud/Testeur-Codexion) | Testeur-Codexion : Stress-test de Codexion : simulations fifo / edf, précision du burnout, helgrind & drd | Shell | 7 | 2026-10-20 |
 <!-- PROJETS:FIN -->
 
-📱 **NetPractice Trainer** *(en cours)* : appli Android pour s'entraîner à NetPractice (cours, quiz, exercices générés, mode défense).
-
-## 💻 Stack
+## Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,py,bash,kotlin,androidstudio,git,linux,ubuntu,vim&theme=dark" alt="C, Python, Bash, Kotlin, Android Studio, Git, Linux, Ubuntu, Vim" />
+<img src="https://skillicons.dev/icons?i=c,py,bash,ts,react,docker,git,linux,ubuntu,vim&theme=dark" alt="C, Python, Bash, TypeScript, React, Docker, Git, Linux, Ubuntu, Vim" />
 
 </div>
 
-## 📊 Activité
+## Activité
 
 <div align="center">
 
@@ -46,5 +52,3 @@
 <img width="90%" src="activite/calendrier.svg" alt="Graphe des contributions" />
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F52FF,100:00BABC&height=100&section=footer" />

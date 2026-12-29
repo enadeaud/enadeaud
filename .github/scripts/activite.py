@@ -5,9 +5,9 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
-FOND, TEXTE, SOUS_TEXTE = "#1a1b27", "#ffffff", "#a9b1d6"
-NIVEAUX = {"NONE": "#2a2e3f", "FIRST_QUARTILE": "#0b4f52", "SECOND_QUARTILE": "#037c80",
-           "THIRD_QUARTILE": "#00a3a5", "FOURTH_QUARTILE": "#00BABC"}
+FOND, TEXTE, SOUS_TEXTE = "#14181d", "#e4e7eb", "#9aa4b0"
+NIVEAUX = {"NONE": "#262c34", "FIRST_QUARTILE": "#3b3370", "SECOND_QUARTILE": "#5a49b0",
+           "THIRD_QUARTILE": "#7f6de0", "FOURTH_QUARTILE": "#a394f5"}
 MOIS = "janv. févr. mars avr. mai juin juil. août sept. oct. nov. déc.".split()
 
 
@@ -30,7 +30,7 @@ def series(jours, aujourdhui):
 def carte_serie(total, actuelle, plus_longue):
     blocs = [(total, "Contributions (1 an)"), (actuelle, "Série actuelle"), (plus_longue, "Plus longue série")]
     textes = "".join(
-        f'<text x="{82 + i * 165}" y="88" font-size="30" font-weight="700" fill="{"#00BABC" if i == 1 else TEXTE}" text-anchor="middle">{v}</text>'
+        f'<text x="{82 + i * 165}" y="88" font-size="30" font-weight="700" fill="{"#a394f5" if i == 1 else TEXTE}" text-anchor="middle">{v}</text>'
         f'<text x="{82 + i * 165}" y="120" font-size="13" fill="{SOUS_TEXTE}" text-anchor="middle">{l}</text>'
         for i, (v, l) in enumerate(blocs))
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="495" height="160" viewBox="0 0 495 160" role="img" '
