@@ -1,4 +1,4 @@
-<img width="100%" src="images/banniere.svg" alt="Enadeaud, étudiant à 42. Recoupe, outil d'investigation OSINT, sort en février 2027." />
+<img width="100%" src="images/banniere.svg" alt="Enadeaud, étudiant à 42. Recolle, outil d'investigation OSINT, sort en février 2027." />
 
 <div align="center">
 
@@ -7,11 +7,11 @@
 
 </div>
 
-**In English:** I'm a student at 42. I build test suites for the school's projects, and Recoupe, an OSINT investigation tool that runs on your own machine. It comes out in February 2027.
+**In English:** I'm a student at 42. I build test suites for the school's projects, and Recolle, an OSINT investigation tool that runs on your own machine. It comes out in February 2027.
 
-## Bientôt : Recoupe
+## Bientôt : Recolle
 
-**Sortie prévue en février 2027.** Un outil d'investigation OSINT qui tourne sur votre machine : vous partez d'un domaine, d'une URL ou d'une adresse IP, et Recoupe rassemble ce que les sources publiques en disent.
+**Sortie prévue en février 2027.** Un outil d'investigation OSINT qui tourne sur votre machine : vous partez d'un domaine, d'une URL ou d'une adresse IP, et Recolle rassemble ce que les sources publiques en disent.
 
 - **Plus de 120 modules** (DNS, certificats, adresses IP, e-mails, pseudonymes, entreprises…), la plupart sans clé d'API
 - **Un graphe** des entités trouvées et de leurs relations
@@ -19,7 +19,7 @@
 - **Passif par défaut** : rien ne contacte la cible sans votre accord
 - **Des rapports** en HTML, JSON, CSV, STIX 2.1 et GraphML
 
-<img width="100%" src="images/recoupe.gif" alt="Une investigation dans Recoupe : choix de la cible example.com, accord avant le module actif, résultats en direct, puis graphe" />
+<img width="100%" src="images/recoupe.gif" alt="Une investigation dans Recolle : choix de la cible example.com, accord avant le module actif, résultats en direct, puis graphe" />
 
 <sub>Données fictives. Python · TypeScript · React</sub>
 
