@@ -30,6 +30,7 @@
 <!-- PROJETS:DEBUT -->
 | Projet | Ce que ça fait | Langage | ⭐ | Dernière maj |
 |---|---|:-:|:-:|:-:|
+| [**recolle-plugins**](https://github.com/enadeaud/recolle-plugins) | — | Python | 0 | 2027-01-01 |
 | [**tester-Libft**](https://github.com/enadeaud/tester-Libft) | Testeur « sardine » : comparaison avec la libc, Valgrind, malloc mis en échec, fuzzing, norme | C | 15 | 2026-12-29 |
 | [**42-stupidity**](https://github.com/enadeaud/42-stupidity) | De petits malus, beaucoup d’absurdité, et parfois Shrek. | Python | 5 | 2026-12-29 |
 | [**Testeur-Printf**](https://github.com/enadeaud/Testeur-Printf) | Testeur « rubben » pour ft_printf : comparaison avec printf, bonus (flags, largeur), Valgrind, norme | C | 8 | 2026-12-29 |
